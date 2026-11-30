@@ -23,7 +23,7 @@ from datetime import UTC, datetime
 from . import OSType, RuleMetadata, register_code_rta
 from ._syslog import config_from_environment, send_syslog
 
-DEFAULT_PANOS_SYSLOG_PORT = 9001
+DEFAULT_PANOS_SYSLOG_PORT = 9123
 SYSLOG_PRIORITY = 14
 APPLIANCE_SERIAL = "RTA-PAN-001"
 OBSERVER_HOSTNAME = "rta-panos"
